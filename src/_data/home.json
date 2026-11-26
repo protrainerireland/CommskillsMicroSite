@@ -1,53 +1,60 @@
 {
-    "sections":[
+    "sections": [
         {
             "id": "top",
-            "link": "/#top", 
-            "text": "Home",  
+            "link": "/",
+            "text": "Home",
             "type": "placeholder"
-        }, 
-        {
-            "id": "banner", 
-            "link": "no", 
-            "type": "banner", 
-            "title": "Communication Skills Training Courses Ireland", 
-            "subtitle": "Contact us for all your Communication Skills training requirements", 
-            "background": "img/ground@-min.png",
-            "image": "svg/undraw_status_update_re_dm9y.svg"
         },
         {
-            "id": "keywordtext",
-            "link": "/#keywordtext", 
-            "text": "About", 
-            "title": "About", 
-            "type": "keywordtext",
-            "image": "/svg/Code Version Control.svg", 
-            "imagePosition": "right",
-            "content":{ 
-                "title": "Using your business communication skills effectively...",
-                "text":[
-                    "Business communication skills include traits that help professionals convey information in the workplace. These skills encompass primary forms of communication like active listening, along with communication techniques that are necessary to build professional relationships, like negotiation and networking skills. Communication skills in business are important for supporting team collaboration, giving and receiving clear feedback and encouraging creativity. Additionally, using your business communication skills effectively can show your employer how you interact with others, initiate activities and achieve results."
-                ]
+            "id": "banner",
+            "link": "no",
+            "type": "banner",
+            "title": "Communication Skills Training Courses Ireland",
+            "subtitle": "Practical, instructor-led training in-person at our Dublin, Cork and Limerick offices, at your premises nationwide or live online. Speak, write and listen with confidence, from customer care and the telephone to business writing and difficult conversations.",
+            "illustration": {
+                "src": "/img/undraw-casual-chat.svg?v=1",
+                "width": 940,
+                "height": 800
             }
         },
         {
-            "id": "summary",
-            "link": "/#summary", 
-            "text": "Why Attend?", 
-            "title": "Why Attend?", 
-            "type": "keywordtext",
-            "image": "", 
-            "imagePosition": "right",
-            "imageWidth": 300, 
-            "content":{
-                "title": "Why attend one of our Communication Skills courses?",
-                "text":[
-                    "Additionally, developing your business communication techniques is advantageous for advancing on the job. Our courses encompass a very broad range of business communication skills, how you can improve them and how you can highlight these skills in the workplace.",
-                    "<a href=/courses>Our courses</a> are highly participative and constantly seek to anchor the skills and knowledge in the participants work situation.  People learn by best by doing and the content will combine generic learning inputs with smart practice using predefined exercises and referencing documents and situations specific to the client organisation where possible."
-                ]
+            "id": "about",
+            "link": "/#about",
+            "text": "About",
+            "title": "About our communication skills courses",
+            "type": "text",
+            "content": [
+                "Good communication skills help you share information clearly, listen well and build strong working relationships. They support teamwork, make it easier to give and receive feedback, and shape how colleagues and customers see you. People who communicate well get results, and are better placed to move on in their careers.",
+                "Our instructor-led <a href=/courses/>courses</a> cover customer service, telephone techniques, business writing, reports and emails, and managing difficult situations. They are highly participative: you learn by doing, with practical exercises and, where possible, examples drawn from your own organisation and everyday work."
+            ],
+            "illustration": {
+                "src": "/img/undraw-presenting.svg?v=1",
+                "width": 871,
+                "height": 473
             }
+        },
+        {
+            "id": "testimonials",
+            "link": "/#testimonials",
+            "type": "quotes",
+            "title": "What our attendees say",
+            "content": {
+                "quotes": []
+            },
+            "text": "Testimonials"
+        },
+        {
+            "id": "get-started",
+            "link": "no",
+            "type": "cta",
+            "title": "Find the right communication skills course for you",
+            "content": "From one-day courses on business emails, report writing and telephone techniques to two-day courses for technical support and telephone sales teams. See what each course covers, then book a date in Dublin, Cork or live online.",
+            "actions": [
+                { "text": "Browse courses", "link": "/courses/" },
+                { "text": "See course dates", "link": "/schedule/" }
+            ],
+            "note": "Training a team? We can run any course at your premises or online, on dates that suit you. <a href=\"#contact\">Contact us</a>"
         }
-         
-        
-    ] 
+    ]
 }

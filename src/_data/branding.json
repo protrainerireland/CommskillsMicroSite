@@ -1,13 +1,11 @@
 {
-    "primary_color": "#306B34", 
-    "secondary_color": "#C3EB78",
-    "foreground_color": "#000000", 
-    "secondary_foreground_color": "#656565",
-    "neutral": "#FFFAFF",
-
-    "gradient_start": "#F5D547",
-    "gradient_end": "#FC7A1E"
+    "primary_color": "#006A89",
+    "primary_strong_color": "#004F66",
+    "secondary_color": "#F1F8FB",
+    "foreground_color": "#122228",
+    "secondary_foreground_color": "#475860",
+    "highlight_color": "#97ED9A",
+    "accent_soft_color": "#DBEFF8",
+    "accent_deep_color": "#002633",
+    "warm_soft_color": "#DBF8DA"
 }
-
-
-
